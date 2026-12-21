@@ -75,8 +75,8 @@
               "type": "price",
               "settings": {
                 "show_sale_price_first": true,
-                "show_installments": true,
-                "show_tax_info": true,
+                "show_installments": false,
+                "show_tax_info": false,
                 "type_preset": "h3",
                 "width": "100%",
                 "alignment": "left",
@@ -699,7 +699,7 @@
                 "accordion_row_P46NdC": {
                   "type": "_accordion-row",
                   "settings": {
-                    "heading": "Details",
+                    "heading": "DESCRIPTION",
                     "open_by_default": true,
                     "icon": "none",
                     "width": 20
@@ -739,6 +739,7 @@
                 "accordion_row_8QU8Dj": {
                   "type": "_accordion-row",
                   "name": "t:names.accordion_row",
+                  "disabled": true,
                   "settings": {
                     "heading": "Stone configuration",
                     "open_by_default": false,
@@ -762,6 +763,7 @@
                 "accordion_row_VwqRzd": {
                   "type": "_accordion-row",
                   "name": "t:names.accordion_row",
+                  "disabled": true,
                   "settings": {
                     "heading": "metal configuration",
                     "open_by_default": false,
@@ -786,6 +788,7 @@
                 "accordion_row_xAWcUb": {
                   "type": "_accordion-row",
                   "name": "t:names.accordion_row",
+                  "disabled": true,
                   "settings": {
                     "heading": "Price configuration",
                     "open_by_default": false,
