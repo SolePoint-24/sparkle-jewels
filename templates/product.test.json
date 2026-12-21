@@ -14,6 +14,7 @@
       "blocks": {
         "judge_me_reviews_preview_badge_kqGwQH": {
           "type": "shopify://apps/judge-me-reviews/blocks/preview_badge/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "disabled": true,
           "settings": {}
         },
         "media-gallery": {
@@ -192,7 +193,34 @@
             "delivery_date_rAwi84": {
               "type": "delivery-date",
               "name": "Delivery Date",
+              "disabled": true,
               "settings": {},
+              "blocks": {}
+            },
+            "text_d9N4T4": {
+              "type": "text",
+              "name": "t:names.text",
+              "settings": {
+                "text": "<p><strong>JHEVAR assures you</strong></p>",
+                "width": "100%",
+                "max_width": "normal",
+                "alignment": "left",
+                "type_preset": "custom",
+                "font": "var(--font-body--family)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "color": "var(--color-foreground)",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
               "blocks": {}
             },
             "group_mPWi7V": {
@@ -291,7 +319,7 @@
                       "type": "text",
                       "name": "t:names.text",
                       "settings": {
-                        "text": "<p>15 days return</p>",
+                        "text": "<p>7 Days Return</p>",
                         "width": "100%",
                         "max_width": "none",
                         "alignment": "center",
@@ -364,7 +392,7 @@
                       "name": "t:names.icon",
                       "settings": {
                         "icon": "price_tag",
-                        "image_upload": "shopify://shop_images/bishallmark.png",
+                        "image_upload": "shopify://shop_images/925_Broken_Circle_Emblem.png",
                         "width": 40,
                         "link": "",
                         "open_in_new_tab": false
@@ -375,7 +403,7 @@
                       "type": "text",
                       "name": "t:names.text",
                       "settings": {
-                        "text": "<p>BIS Hallmarked</p>",
+                        "text": "<p>925 Fine Silver</p>",
                         "width": "100%",
                         "max_width": "normal",
                         "alignment": "center",
@@ -406,6 +434,7 @@
                 "group_pfDwEP": {
                   "type": "group",
                   "name": "t:names.group",
+                  "disabled": true,
                   "settings": {
                     "link": "",
                     "open_in_new_tab": false,
@@ -664,16 +693,29 @@
                 "group_pt6gyM"
               ]
             },
-            "social_share_txGebt": {
-              "type": "social-share",
-              "name": "Social Share",
+            "text_xP4y8C": {
+              "type": "text",
+              "name": "t:names.text",
               "settings": {
-                "title": "Share:",
-                "share_facebook": true,
-                "share_X": true,
-                "share_pinterest": true,
-                "share_whatsapp": true,
-                "share_linkedin": true
+                "text": "<p><strong>This piece is made to order and will be dispatched within 5 - 7 days. However, it may occasionally be available for immediate shipping.</strong></p>",
+                "width": "100%",
+                "max_width": "normal",
+                "alignment": "left",
+                "type_preset": "custom",
+                "font": "var(--font-body--family)",
+                "font_size": "0.875rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "color": "var(--color-foreground)",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 12,
+                "padding-block-end": 12,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
               },
               "blocks": {}
             },
@@ -739,74 +781,42 @@
                 "accordion_row_8QU8Dj": {
                   "type": "_accordion-row",
                   "name": "t:names.accordion_row",
-                  "disabled": true,
                   "settings": {
-                    "heading": "Stone configuration",
+                    "heading": "Specifications",
                     "open_by_default": false,
                     "icon": "none",
                     "width": 20
                   },
                   "blocks": {
-                    "stone_config_XGR3N3": {
-                      "type": "stone-config",
-                      "name": "t:names.stone_configuration",
+                    "text_x7GQdc": {
+                      "type": "text",
+                      "name": "t:names.text",
                       "settings": {
-                        "custom_liquid": ""
+                        "text": "<p>DETAILS:<br/>Base Metal: 925 Sterling Silver<br/>Plating: 18k Gold Tone<br/>Bracelet Type: Chain Bracelet<br/>Closure Type: Spring Clasp<br/>Type of Stone: Evil Eye Bead & Cubic Zirconia<br/>Stone Color: Multicolor<br/>No of Stones: 2</p>",
+                        "width": "fit-content",
+                        "max_width": "normal",
+                        "alignment": "left",
+                        "type_preset": "rte",
+                        "font": "var(--font-body--family)",
+                        "font_size": "1rem",
+                        "line_height": "normal",
+                        "letter_spacing": "normal",
+                        "case": "none",
+                        "wrap": "pretty",
+                        "color": "var(--color-foreground)",
+                        "background": false,
+                        "background_color": "#00000026",
+                        "corner_radius": 0,
+                        "padding-block-start": 0,
+                        "padding-block-end": 0,
+                        "padding-inline-start": 0,
+                        "padding-inline-end": 0
                       },
                       "blocks": {}
                     }
                   },
                   "block_order": [
-                    "stone_config_XGR3N3"
-                  ]
-                },
-                "accordion_row_VwqRzd": {
-                  "type": "_accordion-row",
-                  "name": "t:names.accordion_row",
-                  "disabled": true,
-                  "settings": {
-                    "heading": "metal configuration",
-                    "open_by_default": false,
-                    "icon": "none",
-                    "width": 20
-                  },
-                  "blocks": {
-                    "metal_config_Ctkxh4": {
-                      "type": "metal-config",
-                      "name": "Metal Configuration",
-                      "settings": {
-                        "show_block": true,
-                        "title": "Metal Details"
-                      },
-                      "blocks": {}
-                    }
-                  },
-                  "block_order": [
-                    "metal_config_Ctkxh4"
-                  ]
-                },
-                "accordion_row_xAWcUb": {
-                  "type": "_accordion-row",
-                  "name": "t:names.accordion_row",
-                  "disabled": true,
-                  "settings": {
-                    "heading": "Price configuration",
-                    "open_by_default": false,
-                    "icon": "none",
-                    "width": 20
-                  },
-                  "blocks": {
-                    "price_config_zypxTc": {
-                      "type": "price-config",
-                      "name": "Price_Configuration",
-                      "settings": {
-                        "show_block": true
-                      },
-                      "blocks": {}
-                    }
-                  },
-                  "block_order": [
-                    "price_config_zypxTc"
+                    "text_x7GQdc"
                   ]
                 },
                 "accordion_row_JkddYP": {
@@ -832,15 +842,68 @@
                   "block_order": [
                     "manufacturer_BUH6WD"
                   ]
+                },
+                "accordion_row_VwqRzd": {
+                  "type": "_accordion-row",
+                  "name": "t:names.accordion_row",
+                  "settings": {
+                    "heading": "Return Policy",
+                    "open_by_default": false,
+                    "icon": "none",
+                    "width": 20
+                  },
+                  "blocks": {
+                    "text_HJHgJ9": {
+                      "type": "text",
+                      "name": "t:names.text",
+                      "settings": {
+                        "text": "<p>1. Enjoy hassle-free returns within 7 days of delivery.<br/>2. Products must be unused and packed with original tags.<br/>3. Get your refund within 7–10 working days after pickup and verification.<br/>4. Return of Products purchased under any offers would be eligible for refund.</p>",
+                        "width": "fit-content",
+                        "max_width": "normal",
+                        "alignment": "left",
+                        "type_preset": "rte",
+                        "font": "var(--font-body--family)",
+                        "font_size": "1rem",
+                        "line_height": "normal",
+                        "letter_spacing": "normal",
+                        "case": "none",
+                        "wrap": "pretty",
+                        "color": "var(--color-foreground)",
+                        "background": false,
+                        "background_color": "#00000026",
+                        "corner_radius": 0,
+                        "padding-block-start": 0,
+                        "padding-block-end": 0,
+                        "padding-inline-start": 0,
+                        "padding-inline-end": 0
+                      },
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "text_HJHgJ9"
+                  ]
                 }
               },
               "block_order": [
                 "accordion_row_P46NdC",
                 "accordion_row_8QU8Dj",
-                "accordion_row_VwqRzd",
-                "accordion_row_xAWcUb",
-                "accordion_row_JkddYP"
+                "accordion_row_JkddYP",
+                "accordion_row_VwqRzd"
               ]
+            },
+            "social_share_txGebt": {
+              "type": "social-share",
+              "name": "Social Share",
+              "settings": {
+                "title": "Share:",
+                "share_facebook": true,
+                "share_X": true,
+                "share_pinterest": true,
+                "share_whatsapp": true,
+                "share_linkedin": true
+              },
+              "blocks": {}
             }
           },
           "block_order": [
@@ -852,9 +915,11 @@
             "sku_whatsapp_msg_Bepn9b",
             "buy_buttons_eYQEYi",
             "delivery_date_rAwi84",
+            "text_d9N4T4",
             "group_mPWi7V",
-            "social_share_txGebt",
-            "accordion_Yd4U4w"
+            "text_xP4y8C",
+            "accordion_Yd4U4w",
+            "social_share_txGebt"
           ]
         }
       },
@@ -875,65 +940,6 @@
         "padding-block-end": 0
       }
     },
-    "product_tabs_mq6BCd": {
-      "type": "product-tabs",
-      "blocks": {
-        "tab_wJQBqL": {
-          "type": "tab",
-          "settings": {
-            "title": "jewellery care",
-            "content": "<h3>💎 <strong>Jewellery Care Guide</strong></h3><p>At <strong>Jhevar.com</strong>, each piece is crafted with precision to be cherished for a lifetime. Proper care ensures your <strong>natural or lab-grown diamond jewellery</strong> keeps its brilliance and beauty for years.</p><h4><strong>1. Everyday Habits & What to Avoid</strong></h4><ul><li><strong>Last On, First Off</strong> Wear jewellery <em>after</em> makeup, perfume, hairspray, or lotion. Remove it <em>before</em> bathing or sleeping.</li><li><strong>Avoid Harsh Chemicals & Chlorine</strong> Remove jewellery before swimming or cleaning. Chlorine, bleach, and cleaning agents can weaken gold and damage rhodium plating (in white gold).</li><li><strong>Remove During Physical Activities</strong> Take off jewellery before gym workouts, household chores, gardening, or heavy lifting to avoid bending or loosening settings.</li><li><strong>Handle with Care</strong> Gold is soft, especially <strong>22K & 18K</strong>. Avoid bumps or stacking heavy pieces to prevent scratches and dents.</li></ul><h4><strong>2. Cleaning & Maintenance</strong></h4><ul><li><strong>Gentle Cleaning at Home</strong> Soak jewellery in lukewarm water with mild soap. Brush gently with a soft toothbrush, rinse, and pat dry with a microfiber or lint-free cloth.</li><li><strong>Wipe After Every Wear</strong> Oils and sweat can dull diamonds. A quick wipe with a soft cloth maintains sparkle.</li><li><strong>Avoid Abrasive Cleaners</strong> <em>Never</em> use toothpaste, harsh chemicals, or rough cloths—they can scratch gold and loosen prongs.</li><li><strong>Professional Polishing & Rhodium Replating</strong> White gold may need rhodium replating over time. Yellow & rose gold benefit from occasional polishing.</li></ul><h4><strong>3. Storage Tips</strong></h4><ul><li><strong>Store Separately</strong> Keep pieces in soft pouches or lined jewellery boxes to avoid scratches.</li><li><strong>Keep Dry & Cool</strong> Avoid humid places like bathrooms; moisture can tarnish gold and affect diamond shine.</li><li><strong>Travel Carefully</strong> Use individual pouches or soft-lined travel cases to prevent scratches or bending.</li></ul><h4><strong>4. Diamond & Setting Care</strong></h4><ul><li><strong>Natural & Lab-Grown Diamonds</strong> Both require the same care—regular cleaning restores sparkle.</li><li><strong>Check Settings Regularly</strong> Have prongs or clasps inspected once or twice a year by a professional to prevent stone loss.</li><li><strong>Avoid Ultrasonic Cleaners at Home</strong> Fragile designs may not withstand ultrasonic vibrations. Leave deep cleaning to professionals.</li></ul><h4><strong>5. Quick Care Checklist</strong></h4><p>✅ Remove before swimming, exercising, or cleaning</p><p>✅ Clean gently with mild soap & lukewarm water</p><p>✅ Wipe after each wear with a soft cloth</p><p>✅ Store pieces separately in a dry, cool place</p><p>✅ Get professional inspection & polishing once a year</p><p>✨ Following these simple steps will keep your <strong>gold & diamond jewellery</strong> (natural or lab-grown) shining beautifully for years to come.</p>"
-          }
-        },
-        "tab_wCf6Gt": {
-          "type": "tab",
-          "settings": {
-            "title": "Return & Exchange Policy",
-            "content": "<h3>💎 <strong>Jhevar.com Return & Exchange Policy</strong></h3><p>Welcome to the <strong>Jhevar's Returns Program</strong>!</p><p>We want you to love your jewellery. If not completely satisfied, our <strong>15-day, no-questions-asked return & exchange policy</strong> makes returns simple and fair.</p><h4><strong>1. Return & Exchange Window</strong></h4><ul><li>Available within <strong>15 days</strong> from the date of delivery.</li><li>Jewellery must be unworn, in original packaging, and accompanied by the original certificate & invoice.</li></ul><h4><strong>2. Defective / Damaged Items</strong></h4><ul><li><strong>100% refund or exchange</strong> if the item is damaged or incorrect, upon inspection post-return.</li></ul><h4><strong>3. Regular Returns (No Defect)</strong></h4><ul><li>Returns are subject to a <strong>₹1500 shipping/handling fee</strong> deducted from the refund.</li><li>Exchanges receive <strong>100% value</strong> applied to a new purchase.</li></ul><h4><strong>4. High-Value Transactions</strong></h4><ul><li>Orders above <strong>₹100,000</strong> are eligible for <strong>exchange only</strong>—no direct refund.</li></ul><h4><strong>5. Non-Returnable Items</strong></h4><ul><li>Customized or engraved pieces.</li><li>Loose solitaires (covered under a separate buyback policy).</li><li>International orders are not covered under this policy.</li></ul><h4><strong>6. How to Initiate a Return/Exchange</strong></h4><ol><li><strong>Email: sparklejewels1386@gmail.com </strong>within 15 days of delivery.</li><li>Provide your order number, invoice, certificate copy, and photos of the piece.</li><li>Once approved, we'll send return instructions and a pre-paid shipping label (where available).</li><li>Return the item to undergo quality inspection and valuation.</li><li>Upon approval, refunds or exchange credits are processed within <strong>10-14 business days</strong> via your original payment mode (minus ₹1500 if applicable).</li></ol><h4><strong>7. Policy Constraints</strong></h4><ul><li>Only <strong>one return/exchange per invoice</strong> under this 15-day plan.</li><li>If you've already completed an exchange via this policy, further returns are not eligible.</li><li>The value of any freebies/gifts returned will be deducted proportionally.</li><li>Refunds will exclude any discount portions from promotions.</li></ul><h4><strong>8. After 15 Days</strong></h4><ul><li>All requests after 15 days are ineligible under this policy. Only our standard <strong>Buyback & Exchange Policy</strong> applies.</li></ul><h4><strong>9. Shipping & Liability</strong></h4><ul><li>A prepaid label will be used where available; otherwise, you pay for return shipping.</li><li>We are not liable for returned packages that do not show valid tracking.</li></ul><h4><strong>10. Processing Timeline</strong></h4><ul><li><strong>Inspection & valuation:</strong> Up to 5 business days after receipt.</li><li><strong>Refund/replacement:</strong> 15-20 business days after customer approval.</li></ul><h4><strong>Reach Out Anytime</strong></h4><ul><li><strong>Email:</strong> sparklejewels1386@gmail.com</li><li><strong>Phone/WhatsApp:</strong> +91-8980462440</li></ul>"
-          }
-        }
-      },
-      "block_order": [
-        "tab_wJQBqL",
-        "tab_wCf6Gt"
-      ],
-      "name": "Product Tabs",
-      "settings": {
-        "padding_top": 40,
-        "padding_bottom": 40,
-        "color_scheme": "scheme-5"
-      }
-    },
-    "1758881012ca06b213": {
-      "type": "_blocks",
-      "settings": {
-        "content_direction": "column",
-        "vertical_on_mobile": true,
-        "horizontal_alignment": "flex-start",
-        "vertical_alignment": "center",
-        "align_baseline": false,
-        "horizontal_alignment_flex_direction_column": "flex-start",
-        "vertical_alignment_flex_direction_column": "center",
-        "gap": 12,
-        "section_width": "page-width",
-        "section_height": "",
-        "section_height_custom": 50,
-        "color_scheme": "",
-        "background_media": "none",
-        "video_position": "cover",
-        "background_image_position": "cover",
-        "border": "none",
-        "border_width": 1,
-        "border_opacity": 100,
-        "border_radius": 0,
-        "toggle_overlay": false,
-        "overlay_color": "#00000026",
-        "overlay_style": "solid",
-        "gradient_direction": "to top",
-        "padding-block-start": 0,
-        "padding-block-end": 0
-      }
-    },
     "product_recommendations_xmXAhw": {
       "type": "product-recommendations",
       "blocks": {
@@ -941,10 +947,10 @@
           "type": "text",
           "name": "t:names.header",
           "settings": {
-            "text": "<h2>You might also like...</h2>",
-            "width": "fit-content",
+            "text": "<h3>You might also like</h3>",
+            "width": "100%",
             "max_width": "normal",
-            "alignment": "left",
+            "alignment": "center",
             "type_preset": "rte",
             "font": "var(--font-primary--family)",
             "font_size": "",
@@ -1098,19 +1104,17 @@
       "block_order": [
         "text_R8dDRK"
       ],
-      "custom_css": [
-        ".product-card:hover {box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15); /* strong shadow */ transform: translateY(-2px); /* slight lift */}"
-      ],
+      "custom_css": [],
       "name": "t:names.product_recommendations",
       "settings": {
         "product": "{{ closest.product }}",
         "recommendation_type": "related",
-        "layout_type": "grid",
-        "carousel_on_mobile": false,
-        "max_products": 4,
+        "layout_type": "carousel",
+        "carousel_on_mobile": true,
+        "max_products": 8,
         "columns": 4,
         "mobile_columns": "2",
-        "columns_gap": 12,
+        "columns_gap": 0,
         "rows_gap": 36,
         "icons_style": "arrow",
         "icons_shape": "none",
@@ -1121,46 +1125,54 @@
         "padding-block-end": 48
       }
     },
-    "three_column_collections_JqbWjr": {
-      "type": "three-column-collections",
+    "17978858876f1f1937": {
+      "type": "_blocks",
       "blocks": {
-        "collection_item_NYDjYH": {
-          "type": "collection_item",
+        "judge_me_reviews_review_widget_A4htxb": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
           "settings": {
-            "collection": "bracelets"
-          }
-        },
-        "collection_item_x6nqFA": {
-          "type": "collection_item",
-          "settings": {
-            "collection": "necklaces"
-          }
-        },
-        "collection_item_VNKCDW": {
-          "type": "collection_item",
-          "settings": {
-            "collection": "rings"
+            "review_data": "sample_data",
+            "max_width": 1200,
+            "show_shop_reviews": false,
+            "empty_state": "empty_widget"
           }
         }
       },
       "block_order": [
-        "collection_item_NYDjYH",
-        "collection_item_x6nqFA",
-        "collection_item_VNKCDW"
+        "judge_me_reviews_review_widget_A4htxb"
       ],
-      "name": "Three Column Collections",
       "settings": {
-        "padding_top": 40,
-        "padding_bottom": 40,
-        "color_scheme": "scheme-2"
+        "content_direction": "column",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "flex-start",
+        "vertical_alignment": "center",
+        "align_baseline": false,
+        "horizontal_alignment_flex_direction_column": "flex-start",
+        "vertical_alignment_flex_direction_column": "center",
+        "gap": 12,
+        "section_width": "page-width",
+        "section_height": "",
+        "section_height_custom": 50,
+        "color_scheme": "",
+        "background_media": "none",
+        "video_position": "cover",
+        "background_image_position": "cover",
+        "border": "none",
+        "border_width": 1,
+        "border_opacity": 100,
+        "border_radius": 0,
+        "toggle_overlay": false,
+        "overlay_color": "#00000026",
+        "overlay_style": "solid",
+        "gradient_direction": "to top",
+        "padding-block-start": 0,
+        "padding-block-end": 0
       }
     }
   },
   "order": [
     "main",
-    "product_tabs_mq6BCd",
-    "1758881012ca06b213",
     "product_recommendations_xmXAhw",
-    "three_column_collections_JqbWjr"
+    "17978858876f1f1937"
   ]
 }
