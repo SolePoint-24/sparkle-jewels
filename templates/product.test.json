@@ -96,17 +96,6 @@
               },
               "blocks": {}
             },
-            "reviews": {
-              "type": "review",
-              "settings": {
-                "stars_style": "shaded",
-                "show_number": true,
-                "rating_color": "primary",
-                "type_preset": "paragraph",
-                "alignment": "left"
-              },
-              "blocks": {}
-            },
             "price_a7krng": {
               "type": "price",
               "settings": {
@@ -126,6 +115,17 @@
                 "padding-block-end": 0,
                 "padding-inline-start": 0,
                 "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "reviews": {
+              "type": "review",
+              "settings": {
+                "stars_style": "shaded",
+                "show_number": true,
+                "rating_color": "primary",
+                "type_preset": "paragraph",
+                "alignment": "left"
               },
               "blocks": {}
             },
@@ -842,8 +842,8 @@
           },
           "block_order": [
             "product_title_WE3K4w",
-            "reviews",
             "price_a7krng",
+            "reviews",
             "sku_block_HYMALL",
             "variant_picker_R3rGDr",
             "sku_whatsapp_msg_Bepn9b",
