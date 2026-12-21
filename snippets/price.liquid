@@ -61,11 +61,8 @@ endif
       <span role="group">
         <span class="visually-hidden">{{ 'content.price_regular' | t }}&nbsp;</span>
         <span class="compare-at-price">{{- compare_at_price -}}</span>
-      </span>{% if discount_percentage > 0 %}
-  <span class="jhevar-discount">
-    {{ discount_percentage }}% OFF
+      
   </span>
-{% endif %}
     {% endif %}
 
     {% if show_compare_price %}
