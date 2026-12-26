@@ -45,6 +45,7 @@
     "popover_border": "none",
     "currency_code_enabled_product_pages": false,
     "currency_code_enabled_product_cards": false,
+    "mobile_quick_add": true,
     "show_variant_image": true,
     "variant_swatch_radius": 0,
     "variant_swatch_border_style": "solid",
