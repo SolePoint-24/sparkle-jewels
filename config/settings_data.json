@@ -68,6 +68,11 @@
         "type": "shopify://apps/razorpay-cod-magic-checkout/blocks/magicx-script/c13c688d-5c45-4054-b95f-1edd63faa705",
         "disabled": false,
         "settings": {}
+      },
+      "18015543315820316330": {
+        "type": "shopify://apps/turbo-progress-bar/blocks/progress_bar_app/019ac02e-ecad-7faa-a7ad-15bbc8ccd7e9",
+        "disabled": false,
+        "settings": {}
       }
     },
     "color_schemes": {
