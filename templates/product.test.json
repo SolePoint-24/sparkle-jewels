@@ -109,10 +109,10 @@
               "type": "product-title",
               "name": "t:names.title",
               "settings": {
-                "width": "fit-content",
-                "max_width": "normal",
+                "width": "100%",
+                "max_width": "none",
                 "alignment": "left",
-                "type_preset": "h3",
+                "type_preset": "h5",
                 "font": "var(--font-body--family)",
                 "font_size": "1rem",
                 "line_height": "normal",
@@ -234,8 +234,8 @@
                       "type": "icon",
                       "name": "t:names.icon",
                       "settings": {
-                        "icon": "price_tag",
-                        "image_upload": "shopify://shop_images/return-icon.png",
+                        "icon": "none",
+                        "image_upload": "shopify://shop_images/Bold_Black_Sparkle_Icon_1.png",
                         "width": 40,
                         "link": "",
                         "open_in_new_tab": false
@@ -246,7 +246,7 @@
                       "type": "text",
                       "name": "t:names.text",
                       "settings": {
-                        "text": "<p>7 Days Return</p>",
+                        "text": "<p>Anti-Tarnish Jewellery</p>",
                         "width": "100%",
                         "max_width": "none",
                         "alignment": "center",
@@ -499,7 +499,7 @@
                       "type": "text",
                       "name": "t:names.text",
                       "settings": {
-                        "text": "<p>Free Shipping</p>",
+                        "text": "<p>Free Shipping over ₹1999</p>",
                         "width": "100%",
                         "max_width": "normal",
                         "alignment": "center",
@@ -572,7 +572,7 @@
                       "name": "t:names.icon",
                       "settings": {
                         "icon": "price_tag",
-                        "image_upload": "shopify://shop_images/lifetime-exchnage-icon.png",
+                        "image_upload": "shopify://shop_images/jhevar_2.png",
                         "width": 40,
                         "link": "",
                         "open_in_new_tab": false
@@ -583,7 +583,7 @@
                       "type": "text",
                       "name": "t:names.text",
                       "settings": {
-                        "text": "<p>Lifetime Exchange</p>",
+                        "text": "<p>Jhevar Certified</p>",
                         "width": "100%",
                         "max_width": "normal",
                         "alignment": "center",
@@ -750,7 +750,7 @@
                 "alignment": "left",
                 "type_preset": "custom",
                 "font": "var(--font-body--family)",
-                "font_size": "1rem",
+                "font_size": "0.75rem",
                 "line_height": "normal",
                 "letter_spacing": "normal",
                 "case": "none",
