@@ -930,13 +930,54 @@
                   "block_order": [
                     "text_HJHgJ9"
                   ]
+                },
+                "accordion_row_wnrDwA": {
+                  "type": "_accordion-row",
+                  "name": "t:names.accordion_row",
+                  "settings": {
+                    "heading": "Jewellery Care Guide",
+                    "open_by_default": false,
+                    "icon": "none",
+                    "width": 20
+                  },
+                  "blocks": {
+                    "text_h3tbRT": {
+                      "type": "text",
+                      "settings": {
+                        "text": "<ol><li><strong>Avoid Water & Chemicals:</strong> Keep jewellery away from perfumes, lotions, soaps and harsh chemicals.</li><li><strong>Store Safely:</strong> Store in an airtight pouch or jewellery box to prevent tarnishing.</li><li><strong>Keep It Dry:</strong> Remove jewellery before showering, swimming or exercising.</li><li><strong>Clean Gently:</strong> Use a soft, dry polishing cloth to maintain its shine.</li></ol>",
+                        "width": "100%",
+                        "max_width": "normal",
+                        "alignment": "left",
+                        "type_preset": "rte",
+                        "font": "var(--font-body--family)",
+                        "font_size": "1rem",
+                        "line_height": "normal",
+                        "letter_spacing": "normal",
+                        "case": "none",
+                        "wrap": "pretty",
+                        "color": "var(--color-foreground)",
+                        "background": false,
+                        "background_color": "#00000026",
+                        "corner_radius": 0,
+                        "padding-block-start": 0,
+                        "padding-block-end": 0,
+                        "padding-inline-start": 0,
+                        "padding-inline-end": 0
+                      },
+                      "blocks": {}
+                    }
+                  },
+                  "block_order": [
+                    "text_h3tbRT"
+                  ]
                 }
               },
               "block_order": [
                 "accordion_row_P46NdC",
                 "accordion_row_8QU8Dj",
                 "accordion_row_JkddYP",
-                "accordion_row_VwqRzd"
+                "accordion_row_VwqRzd",
+                "accordion_row_wnrDwA"
               ]
             },
             "social_share_txGebt": {
