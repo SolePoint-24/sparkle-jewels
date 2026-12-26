@@ -1,6 +1,206 @@
+{% doc %}
+  @prompt
+    An interactive before/after image slider. It should show 2 images overlapped that can be compared by dragging the slider.
+{% enddoc %}
+{% assign ai_gen_id = block.id | replace: '_', '' | downcase %}
+
+{% style %}
+  .ai-before-after-{{ ai_gen_id }} {
+    display: block;
+    width: {{ block.settings.desktop_width_percent }}%;
+    max-width: 100%;
+  }
+  .ai-before-after-{{ ai_gen_id }}__frame {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    aspect-ratio: {{ block.settings.aspect_ratio }};
+    background: #e9e4e0;
+    touch-action: none;
+  }
+  .ai-before-after-{{ ai_gen_id }}__image,
+  .ai-before-after-{{ ai_gen_id }}__placeholder {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+  .ai-before-after-{{ ai_gen_id }}__image {
+    display: block;
+    object-fit: cover;
+  }
+  .ai-before-after-{{ ai_gen_id }}__placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e9e4e0;
+    color: #433625;
+  }
+  .ai-before-after-{{ ai_gen_id }}__placeholder svg {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .ai-before-after-{{ ai_gen_id }}__empty {
+    position: absolute;
+    z-index: 1;
+    bottom: 16px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 8px 12px;
+    background: #ffffff;
+    color: #000000;
+    font-size: 14px;
+    text-align: center;
+  }
+  .ai-before-after-{{ ai_gen_id }}__clip {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    clip-path: inset(0 50% 0 0);
+  }
+  .ai-before-after-{{ ai_gen_id }}__clip img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .ai-before-after-{{ ai_gen_id }}__label {
+    position: absolute;
+    top: 16px;
+    z-index: 2;
+    padding: 7px 11px;
+    background: #ffffff;
+    color: #000000;
+    font-size: 12px;
+    line-height: 1.2;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+  }
+  .ai-before-after-{{ ai_gen_id }}__label--before { left: 16px; }
+  .ai-before-after-{{ ai_gen_id }}__label--after { right: 16px; }
+  .ai-before-after-{{ ai_gen_id }}__range {
+    position: absolute;
+    z-index: 4;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    opacity: 0;
+    cursor: ew-resize;
+    touch-action: none;
+  }
+  .ai-before-after-{{ ai_gen_id }}__divider {
+    position: absolute;
+    z-index: 3;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    width: 2px;
+    background: #ffffff;
+    transform: translateX(-50%);
+    pointer-events: none;
+  }
+  .ai-before-after-{{ ai_gen_id }}__handle {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 44px;
+    height: 44px;
+    border: 2px solid #000000;
+    border-radius: 50%;
+    background: #ffffff;
+    color: #000000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: translate(-50%, -50%);
+    font-size: 18px;
+    line-height: 1;
+  }
+  .ai-before-after-{{ ai_gen_id }}__range:focus-visible + .ai-before-after-{{ ai_gen_id }}__divider {
+    outline: 3px solid #000000;
+    outline-offset: 3px;
+  }
+{% endstyle %}
+
+<before-after-{{ ai_gen_id }} class="ai-before-after-{{ ai_gen_id }}" {{ block.shopify_attributes }}>
+  <div class="ai-before-after-{{ ai_gen_id }}__frame" data-position="50">
+    {% if block.settings.after_image != blank %}
+      <img class="ai-before-after-{{ ai_gen_id }}__image" src="{{ block.settings.after_image | image_url: width: 2000 }}" alt="{{ block.settings.after_image.alt | default: block.settings.after_label | escape }}" loading="lazy" width="{{ block.settings.after_image.width }}" height="{{ block.settings.after_image.height }}">
+    {% else %}
+      <div class="ai-before-after-{{ ai_gen_id }}__placeholder">{{ 'image' | placeholder_svg_tag }}</div>
+    {% endif %}
+    <div class="ai-before-after-{{ ai_gen_id }}__clip">
+      {% if block.settings.before_image != blank %}
+        <img src="{{ block.settings.before_image | image_url: width: 2000 }}" alt="{{ block.settings.before_image.alt | default: block.settings.before_label | escape }}" loading="lazy" width="{{ block.settings.before_image.width }}" height="{{ block.settings.before_image.height }}">
+      {% else %}
+        <div class="ai-before-after-{{ ai_gen_id }}__placeholder">{{ 'image' | placeholder_svg_tag }}</div>
+      {% endif %}
+    </div>
+    <span class="ai-before-after-{{ ai_gen_id }}__label ai-before-after-{{ ai_gen_id }}__label--before">{{ block.settings.before_label | escape }}</span>
+    <span class="ai-before-after-{{ ai_gen_id }}__label ai-before-after-{{ ai_gen_id }}__label--after">{{ block.settings.after_label | escape }}</span>
+    <input class="ai-before-after-{{ ai_gen_id }}__range" type="range" min="0" max="100" value="50" aria-label="{{ block.settings.slider_label | escape }}" aria-valuetext="50% {{ block.settings.before_label | escape }}">
+    <div class="ai-before-after-{{ ai_gen_id }}__divider" aria-hidden="true"><span class="ai-before-after-{{ ai_gen_id }}__handle">↔</span></div>
+    {% if block.settings.before_image == blank or block.settings.after_image == blank %}
+      <span class="ai-before-after-{{ ai_gen_id }}__empty">Add both images to enable the comparison</span>
+    {% endif %}
+  </div>
+</before-after-{{ ai_gen_id }}>
+
+<script>
+  (function() {
+    const tagName = 'before-after-{{ ai_gen_id }}';
+    if (customElements.get(tagName)) return;
+    class BeforeAfter{{ ai_gen_id }} extends HTMLElement {
+      connectedCallback() {
+        this.frame = this.querySelector('.ai-before-after-{{ ai_gen_id }}__frame');
+        this.range = this.querySelector('.ai-before-after-{{ ai_gen_id }}__range');
+        this.clip = this.querySelector('.ai-before-after-{{ ai_gen_id }}__clip');
+        this.divider = this.querySelector('.ai-before-after-{{ ai_gen_id }}__divider');
+        this.range.addEventListener('input', () => this.updatePosition(this.range.value));
+        this.frame.addEventListener('pointerdown', (event) => {
+          if (event.target === this.range) return;
+          this.frame.setPointerCapture(event.pointerId);
+          this.setFromPointer(event);
+        });
+        this.frame.addEventListener('pointermove', (event) => {
+          if (this.frame.hasPointerCapture(event.pointerId)) this.setFromPointer(event);
+        });
+        this.updatePosition(this.range.value);
+      }
+      setFromPointer(event) {
+        const bounds = this.frame.getBoundingClientRect();
+        const value = Math.max(0, Math.min(100, ((event.clientX - bounds.left) / bounds.width) * 100));
+        this.range.value = value;
+        this.updatePosition(value);
+      }
+      updatePosition(value) {
+        this.clip.style.clipPath = 'inset(0 ' + (100 - value) + '% 0 0)';
+        this.divider.style.left = value + '%';
+        this.range.setAttribute('aria-valuetext', Math.round(value) + '% {{ block.settings.before_label | escape }}');
+      }
+    }
+    customElements.define(tagName, BeforeAfter{{ ai_gen_id }});
+  })();
+</script>
+
 {% schema %}
- {
-   "name": "AI_Block",
-   "tag": "shopify-ai-generated-block"
- }
+{
+  "name": "Before/after slider",
+  "settings": [
+    { "type": "header", "content": "Images" },
+    { "type": "image_picker", "id": "before_image", "label": "Before image" },
+    { "type": "image_picker", "id": "after_image", "label": "After image" },
+    { "type": "range", "id": "desktop_width_percent", "label": "Desktop width", "min": 50, "max": 100, "step": 5, "unit": "%", "default": 100 },
+    { "type": "select", "id": "aspect_ratio", "label": "Image proportions", "options": [ { "value": "1 / 1", "label": "Square" }, { "value": "4 / 3", "label": "Landscape" }, { "value": "3 / 4", "label": "Portrait" }, { "value": "16 / 9", "label": "Wide" } ], "default": "4 / 3" },
+    { "type": "header", "content": "Labels and accessibility" },
+    { "type": "text", "id": "before_label", "label": "Before label", "default": "Before" },
+    { "type": "text", "id": "after_label", "label": "After label", "default": "After" },
+    { "type": "text", "id": "slider_label", "label": "Slider accessibility label", "default": "Compare before and after images" }
+  ],
+  "presets": [ { "name": "Before/after slider" } ],
+  "tag": null,
+  "class": "before-after-slider"
+}
 {% endschema %}
